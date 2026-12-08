@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36056486/README.md)
 # ap0f COPY
 
 ![ap0f COPY splash screen](screenshot.png)
