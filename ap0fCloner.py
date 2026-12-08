@@ -676,11 +676,17 @@ def interactive():
     if not url:
         sys.exit('No URL given.')
     out()
+    out(paint('What do you want from the site?', HI, True))
+    for key, (name, desc) in MODES.items():
+        out(paint(f'  [{key}] ', HI, True) + paint(f'{name:<12}', TEXT) + paint(desc, MUTED))
+    out()
+    mode = ask_int('Choose 1-3', 3, 1, 3)
+    out()
     js = have_playwright()
     if not js:
         out(paint('Tip: pip install playwright  (for JS-heavy sites + Auto Scroll)', MUTED))
         out()
-    return (url, 3, 500, js, False)
+    return (url, mode, 500, js, False)
 def main():
     global SPEED
     ap = argparse.ArgumentParser(description='ap0f COPY - website front-end cloner')
