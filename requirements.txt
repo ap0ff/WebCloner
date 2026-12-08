@@ -1,0 +1,12 @@
+# ap0f COPY - website front-end cloner
+# Requires Python 3.9 or newer
+
+# HTTP requests (static mode)
+requests>=2.31.0
+
+# HTML parsing and link rewriting
+beautifulsoup4>=4.12.0
+
+# Optional but recommended: JS-heavy sites + auto scroll (--js)
+# After installing, run once:  playwright install chromium
+playwright>=1.40.0
