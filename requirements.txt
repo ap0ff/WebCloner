@@ -1,4 +1,4 @@
-# ap0f COPY - website front-end cloner
+# ap0f COPY - website cloner
 # Requires Python 3.9 or newer
 
 # HTTP requests (static mode)
