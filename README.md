@@ -1,6 +1,6 @@
 # ap0f COPY
 
-![ap0f COPY splash screen]([screenshot.png](https://github.com/ap0ff/WebCloner/blob/6740fa86cb26938849802727d4db96cce4e26ce5/Screenshot.png))
+![image alt]([screenshot.png](https://github.com/ap0ff/WebCloner/blob/6740fa86cb26938849802727d4db96cce4e26ce5/Screenshot.png))
 
 A terminal tool that clones a website's front-end. It downloads pages, CSS, JS, images, fonts and videos, then rewrites the links so the copy works offline.
 
