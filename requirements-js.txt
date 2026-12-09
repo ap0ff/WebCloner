@@ -1,0 +1,2 @@
+# Optional packages for JavaScript-rendered pages (--js).
+playwright>=1.40.0
