@@ -20,15 +20,15 @@ playwright install chromium   # optional, only needed for --js
 **Interactive** - paste the URL, then choose what you want (1-3):
 
 ```bash
-python ap0f_copy.py
+python ap0fCloner.py
 ```
 
 **Command line:**
 
 ```bash
-python ap0f_copy.py https://example.com
-python ap0f_copy.py https://example.com --mode 1
-python ap0f_copy.py https://example.com --mode 3 --js --max-pages 50 -o ./my_copy
+python ap0fCloner.py https://example.com
+python ap0fCloner.py https://example.com --mode 1
+python ap0fCloner.py https://example.com --mode 3 --js --max-pages 50 -o ./my_copy
 ```
 
 ## Modes
